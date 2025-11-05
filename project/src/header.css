@@ -1,0 +1,179 @@
+  img{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+.head{
+    /* display: flex;
+    align-items: center;
+    
+    padding: 50px;
+     flex-direction: column;
+     gap: 35px;  */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* gap between left & right */
+    padding: 50px;
+    flex-direction: row;  /* instead of column */
+    gap: 50px; 
+}
+/* .head img{
+ 
+ margin-top: 50px;
+
+} */
+
+
+.head-left {
+    flex: 1;  /* takes left side space */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.head-right {
+    flex: 1;  /* takes right side space */
+    display: flex;
+    justify-content: center;
+}
+
+.head-right img {
+    width: 300px;
+    height: 300px;
+
+    border-radius:400px;
+    margin-top: 0; /* remove old margin */
+    /* background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%); */
+     /* background: linear-gradient(135deg, #00ff88, #0099ff); */
+     
+     box-shadow: 0 10px 20px rgba(0, 255, 0, 0.7),   /* green shadow */
+                0 10px 20px rgba(255, 255, 0, 0.7); /* yellow shadow */
+
+
+    background-size: 200% 200%;
+   
+    animation: borderGlow 3s linear infinite;
+
+}
+@keyframes borderGlow{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-size: 0% 50%;
+    }
+}
+.head-left h1{
+    text-align:center;
+    /* margin-right:40px; */
+    width: 120%;
+    font-size: 90px;
+    font-weight: 600;
+    margin-top:100px;
+   
+   
+   
+}
+.head-left h1 span{
+   
+       background: linear-gradient(135deg, #00ff00, #ffff00); 
+      background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.head-left p{
+    width: 100%;
+    text-align:center;
+    font-size: 24px;
+    line-height: 30px;
+    margin-left:30px;
+   /* margin-top: 1rem; */
+   /* display: inline-block; */
+}
+.head-action{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    font-weight: 500;
+    
+
+}
+.head-connect{
+    display: flex;
+    padding: 25px 45px;
+    border-radius: 50px;
+      background: linear-gradient(135deg, #00ff00, #ffff00); 
+    cursor: pointer;
+    margin-left:100px;
+ }
+.head-resume{
+     display: inline-block;
+  padding: 12px 25px;
+  border-radius: 30px;
+  color: white;
+  background: linear-gradient(135deg,#00ff00, #ffff00 );
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 15px #00ff00;
+  transition: all 0.3s ease;
+     
+} 
+
+.head-connect:hover{
+    border: 2px solid white;
+}
+.head-resume:hover{
+    border-color: #57ff15;
+} 
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+/* Circle style for all icons */
+.icon-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  color: white;
+  background: transparent;
+  border: 2px solid  #57ff15;
+  box-shadow: 0 0 15px  #57ff15;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.icon-circle:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px  #57ff15, 0 0 40px  #57ff15;
+}
+
+/* Individual color themes */
+.github:hover {
+ 
+}
+
+.linkedin:hover {
+ 
+}
+
+.email:hover {
+  
+}
+
+
+

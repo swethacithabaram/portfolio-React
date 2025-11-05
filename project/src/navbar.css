@@ -1,0 +1,47 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    margin: 20px 50px;
+}
+
+.navbar h1{
+    
+
+    /* background:linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%); */
+     /* background: linear-gradient(135deg, #00ff88, #0099ff); */
+      background: linear-gradient(135deg, #00ff00, #ffff00); /* Green → Yellow → Sky Blue */
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 100px;
+    font-size: 20px;
+    cursor: pointer;
+   
+    
+    
+}
+.nav-connect{
+    padding: 20px 20px;
+    border-radius: 50px;
+        background: linear-gradient(135deg, #00ff00, #ffff00); 
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.nav-connect:hover{
+    transform: scale(1.05);
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #00ff00;
+}
+section {
+  scroll-margin-top: 100px; /* navbar height ku etra */
+}

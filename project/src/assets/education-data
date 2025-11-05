@@ -1,0 +1,26 @@
+const Education_data =[
+    {
+        e_no:"01",
+        e_name:"python",
+        e_desc:"language progarmming"
+    },
+
+     {
+        e_no:"02 ",
+        e_name:"front-end",
+        e_desc:"language progarmming"
+    },
+
+     {
+        e_no:" 03  ",
+        e_name:"back-end",
+        e_desc:"language progarmming"
+    },
+
+     {
+        e_no:"04",
+        e_name:"ui and ux",
+        e_desc:"language progarmming"
+    }
+]
+export default Education_data
